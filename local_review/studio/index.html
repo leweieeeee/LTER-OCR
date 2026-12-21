@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LTER · Survey review</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-mark" viewBox="0 0 24 24"><path d="M4 17c3-4 5-4 8 0s5 4 8 0M4 12c3-4 5-4 8 0s5 4 8 0M4 7c3-4 5-4 8 0s5 4 8 0"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5M4 16v4h16v-4"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v12m-5-5 5 5 5-5M4 17v3h16v-3"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-fit" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6-7 7M4 14v6h6m-6 6 7-7"/></symbol>
+    <symbol id="i-panel" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M15 4v16"/></symbol>
+    <symbol id="i-page" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 9h18M3 14h18M9 4v16m6-16v16"/></symbol>
+    <symbol id="i-sheet" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v16m6-11v11"/></symbol>
+    <symbol id="i-undo" viewBox="0 0 24 24"><path d="m9 7-5 5 5 5M4 12h10a5 5 0 0 1 5 5v2"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="m12 3 10 18H2zM12 9v5m0 3h.01"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4m0 1c5-4 9 4 15 0v10c-6 4-10-4-15 0"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 4h8l10 10-7 7L3 10z"/><circle cx="7.5" cy="8" r="1.3"/></symbol>
+    <symbol id="i-area" viewBox="0 0 24 24"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/><path d="M9 9h6v6H9z"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-2 2m3 5a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l2-2"/></symbol>
+  </svg>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-accuracy" viewBox="0 0 24 24"><path d="M4 19h16M7 15v-4m5 4V6m5 9V9"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  </svg>
+  <header class="masthead">
+    <div class="brand"><span class="brand-mark"><svg><use href="#i-mark"/></svg></span><span>LTER</span><span class="brand-divider"></span><span class="brand-name">Survey review</span><span class="release-badge">v1</span></div>
+    <button id="accuracy-open" class="accuracy-open" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Accuracy details">
+      <span class="accuracy-icon"><svg aria-hidden="true"><use href="#i-accuracy"/></svg></span>
+      <span class="accuracy-caption">Accuracy</span>
+      <span class="accuracy-metric"><span id="accuracy-page-label">Page</span><strong id="accuracy-page-value">—</strong></span>
+      <span class="accuracy-metric"><span id="accuracy-all-label">All files</span><strong id="accuracy-all-value">—</strong></span>
+      <svg class="accuracy-chevron" aria-hidden="true"><use href="#i-down"/></svg>
+    </button>
+    <div class="mast-actions"><span class="local-indicator"><i></i> Local workspace</span><button id="upload-button" class="button primary"><svg><use href="#i-upload"/></svg> Upload PDF</button><input id="upload-file" type="file" accept="application/pdf,.pdf" hidden></div>
+  </header>
+  <main class="app-shell">
+    <section class="document-bar" aria-label="Document controls">
+      <div class="document-select"><label for="document">DOCUMENT</label><select id="document" aria-label="Select document"></select></div>
+      <div class="version-select"><label for="version">Result</label><select id="version" aria-label="Result version"><option value="latest">Latest</option><option value="previous">Previous</option></select></div>
+      <span id="document-meta" class="document-meta"></span>
+      <span id="document-kind" class="document-kind" hidden></span>
+      <span id="review-save-status" class="review-save-status" role="status" aria-live="polite">Review ready</span>
+      <div class="document-actions"><button id="compare" class="button" disabled>Compare versions</button><button id="inspect-toggle" class="button" aria-pressed="false"><svg><use href="#i-panel"/></svg> Inspector</button><button id="download" class="button dark"><svg><use href="#i-download"/></svg> Export Excel</button><button id="feedback-open" class="button feedback-button" disabled><svg><use href="#i-download"/></svg> Download feedback ZIP</button></div>
+    </section>
+    <div id="review-save-problem" class="review-save-problem" hidden><span id="review-save-message" role="alert"></span><button id="review-retry" class="small-button">Retry save</button><button id="review-use-file" class="small-button" hidden>Use saved review</button><button id="review-keep-mine" class="small-button" hidden>Keep my review</button></div>
+    <div id="processing-summary" class="processing-summary" aria-live="polite" hidden></div>
+    <div id="notice" class="notice" role="status" hidden></div>
+    <div class="work-area" id="work-area">
+      <div class="review-column">
+        <section class="view-controls" aria-label="View controls">
+          <div class="page-control"><span class="control-label">Page</span><button id="prev-page" class="icon-button" aria-label="Previous page"><svg><use href="#i-left"/></svg></button><select id="page" aria-label="Page"></select><button id="next-page" class="icon-button" aria-label="Next page"><svg><use href="#i-right"/></svg></button></div>
+          <span class="control-divider"></span>
+          <div class="zoom-control"><span class="control-label">Zoom</span><button id="zoom-out" class="icon-button" aria-label="Zoom out"><svg><use href="#i-minus"/></svg></button><span id="zoom-value">100%</span><button id="zoom-in" class="icon-button" aria-label="Zoom in"><svg><use href="#i-plus"/></svg></button><button id="fit" class="small-button"><svg><use href="#i-fit"/></svg> Fit page</button><button id="fit-width" class="small-button">Width</button><button id="focus-selection" class="small-button"><svg><use href="#i-target"/></svg> Selection</button></div>
+          <div class="overlay-control"><span class="control-label">Overlays</span><label><input id="show-tables" type="checkbox" checked> Tables</label><label><input id="show-words" type="checkbox"> Text boxes</label><label><input id="show-confidence" type="checkbox"> Confidence</label><label><input id="show-truth" type="checkbox" checked> Ground truth</label><label><input id="show-difficult" type="checkbox" checked> Difficult</label></div>
+        </section>
+        <div class="review-toolbar" id="review-toolbar">
+          <div class="review-navigation"><button id="next-error" class="small-button error-navigation" disabled><svg><use href="#i-alert"/></svg> Next error <span id="error-count" class="navigation-count">0</span></button><button id="uncertain" class="small-button" title="Visit low-confidence readings and values flagged by field checks" disabled><svg><use href="#i-target"/></svg> Next uncertain</button><span id="w8-review-legend" class="w8-review-key" hidden><span class="w8-review-badge" aria-hidden="true">!</span> Field check</span><button id="mark-difficult" class="small-button difficult-navigation" disabled><svg><use href="#i-flag"/></svg> Mark difficult</button><button id="difficult-list-open" class="small-button difficult-navigation"><svg><use href="#i-flag"/></svg> Difficult cases <span id="difficult-count" class="navigation-count">0</span></button><button id="tag-selection" class="small-button tag-button" disabled><svg><use href="#i-tag"/></svg> Tag selection</button><button id="tag-list-open" class="small-button tag-button"><svg><use href="#i-tag"/></svg> Tagged items <span id="tag-count" class="navigation-count">0</span></button></div>
+          <div id="truth-preview" class="truth-preview" role="status" aria-live="polite"><span class="preview-hint">Select a box or Excel cell to see its reference and output.</span></div>
+        </div>
+        <section class="visual-views" id="visual-views" aria-label="Source and reconstructed table">
+          <article class="view-panel" id="source-panel">
+            <div class="panel-head"><div class="panel-title"><span class="view-icon"><svg><use href="#i-page"/></svg></span><div><h2>Original scan</h2><p>Oriented PDF page</p></div></div><button class="icon-button expand" data-focus="source" aria-label="Expand original scan" title="Expand original scan"><svg><use href="#i-expand"/></svg></button></div>
+            <div class="viewport" id="source-view" tabindex="0" aria-label="Scrollable original scan"><div class="canvas-holder" id="source-holder"></div></div>
+            <div class="reading-bar"><button id="select-area" class="small-button" type="button" aria-pressed="false" title="Drag across the scan or use the arrow keys to select an area"><svg><use href="#i-area"/></svg> Select area</button><span id="area-hint" hidden>Drag or use arrows · Shift to resize · Enter to select</span><a id="open-pdf" target="_blank" rel="noopener">Open PDF ↗</a></div>
+          </article>
+          <article class="view-panel" id="table-panel">
+            <div class="panel-head"><div class="panel-title"><span class="view-icon"><svg><use href="#i-grid"/></svg></span><div><h2>Reconstructed table</h2><p>Detected layout and readings</p></div></div><button class="icon-button expand" data-focus="table" aria-label="Expand reconstructed table" title="Expand reconstructed table"><svg><use href="#i-expand"/></svg></button></div>
+            <div class="viewport" id="table-view" tabindex="0" aria-label="Scrollable reconstructed table"><div class="canvas-holder" id="table-holder"></div></div>
+            <div class="reading-bar"><label for="reading">Reading</label><select id="reading"><option value="selected">Selected OCR</option></select></div>
+          </article>
+        </section>
+        <div class="legend" id="legend" aria-label="Confidence legend"><span class="legend-label">Source OCR confidence</span><span><i class="dot low"></i> Below 85%</span><span><i class="dot medium"></i> 85–&lt;95%</span><span><i class="dot high"></i> 95%+</span><span><i class="dot unknown"></i> Unavailable</span><span class="selection-key"><i></i> Selection</span></div>
+        <div class="legend truth-legend" id="truth-legend" aria-label="Ground truth legend" hidden><span class="legend-label">Excel ground truth</span><span class="truth-correct"><i>✓</i> Correct <b data-count="correct">0</b></span><span class="truth-incorrect"><i>×</i> Different <b data-count="incorrect">0</b></span><span class="truth-missing"><i>∅</i> Missing <b data-count="missing">0</b></span><span class="truth-formatting"><i>≈</i> Formatting <b data-count="formatting">0</b></span><span class="truth-unverified"><i>?</i> Unverified <b data-count="unverified">0</b></span><span id="record-counts" hidden></span><label id="formatting-option" hidden><input id="include-formatting" type="checkbox"> Include formatting</label><span class="selection-key"><i></i> Selection</span></div>
+        <div id="sheet-resize" class="resize-handle" role="separator" aria-label="Resize spreadsheet height" aria-orientation="horizontal" tabindex="0"><span></span></div>
+        <section class="sheet-panel" id="sheet-panel" aria-label="Excel output">
+          <div class="sheet-head"><div class="panel-title"><span class="view-icon"><svg><use href="#i-sheet"/></svg></span><div><h2>Excel output</h2><p id="sheet-meta">Workbook values</p></div></div><div class="sheet-actions"><button id="exclude-row" class="small-button" disabled>Exclude row</button><button id="undo" class="small-button" disabled><svg><use href="#i-undo"/></svg> Undo</button><button id="clear" class="small-button" disabled>Clear changes</button></div></div>
+          <div class="formula-bar"><span id="cell-address" class="address">—</span><span class="formula-symbol">ƒx</span><input id="formula" aria-label="Edit selected output cell" placeholder="Select a workbook cell to edit" disabled><button id="apply-edit" class="small-button" disabled>Apply</button><div class="selection-tray" id="selection-tray" hidden></div></div>
+          <div id="sheet-scroll" class="sheet-scroll" tabindex="0" aria-label="Spreadsheet"><table id="sheet-grid" aria-label="Excel output"></table></div>
+          <div class="sheet-foot"><span id="edit-count">No edits</span><div class="save-controls"><span id="correction-status" role="status" aria-live="polite">File saving ready</span><button id="correction-retry" class="small-button" hidden>Retry</button><span id="correction-conflict" hidden><button id="correction-use-file" class="small-button">Use file</button><button id="correction-keep-mine" class="small-button">Keep mine</button></span></div><span class="keyboard-hint">Arrow keys to move · Enter to edit</span></div>
+        </section>
+      </div>
+      <aside id="inspector" class="inspector" hidden>
+        <div class="inspector-head"><div><span class="eyebrow">EVIDENCE</span><h2>Source inspector</h2></div><button id="close-inspector" class="icon-button" aria-label="Close inspector"><svg><use href="#i-close"/></svg></button></div>
+        <div id="inspector-body" class="inspector-body"></div>
+      </aside>
+    </div>
+  </main>
+  <dialog id="accuracy-dialog" aria-labelledby="accuracy-title" aria-describedby="accuracy-method">
+    <div class="accuracy-dialog-head">
+      <div><span class="eyebrow">GROUND TRUTH</span><h2 id="accuracy-title">Accuracy by page</h2></div>
+      <button id="accuracy-close" class="icon-button" type="button" aria-label="Close accuracy details"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="accuracy-intro">
+      <p id="accuracy-method">File totals use correct Excel cells ÷ verified Excel cells. A page without verified Excel cells can show accuracy against verified scan readings. Missing and extra records are counted separately.</p>
+      <p id="accuracy-version"></p>
+    </div>
+    <div class="accuracy-status-row">
+      <span id="accuracy-status" role="status" aria-live="polite"></span>
+      <button id="accuracy-retry" class="small-button" type="button" hidden>Retry</button>
+    </div>
+    <div id="accuracy-breakdown" class="accuracy-breakdown" tabindex="0"></div>
+  </dialog>
+  <dialog id="comparison-dialog" aria-labelledby="comparison-title">
+    <div class="comparison-head"><div><span class="eyebrow">SAVED RESULTS</span><h2 id="comparison-title">Version comparison</h2><p id="comparison-subtitle"></p></div><button id="close-comparison" class="icon-button" aria-label="Close comparison"><svg><use href="#i-close"/></svg></button></div>
+    <div id="comparison-summary" class="comparison-summary"></div>
+    <div class="comparison-filters"><label>Show <select id="comparison-filter"><option value="differences">All differences</option><option value="becameCorrect">Became correct</option><option value="becameIncorrect">Became incorrect</option><option value="filled">Filled</option><option value="cleared">Cleared</option><option value="changed">Changed values</option><option value="added">Added records</option><option value="removed">Removed records</option><option value="unpaired">Unmatched records</option><option value="unchanged">Unchanged</option></select></label><label>Field <select id="comparison-field"><option value="">All fields</option></select></label><label>Search <input id="comparison-search" type="search" placeholder="Value or address"></label></div>
+    <div class="comparison-results" id="comparison-results" tabindex="0"></div>
+    <div class="comparison-foot"><span id="comparison-count"></span><button id="comparison-more" class="small-button" hidden>Show more</button></div>
+  </dialog>
+  <dialog id="difficult-dialog" aria-labelledby="difficult-title">
+    <div class="comparison-head"><div><span class="eyebrow">SAVED SOURCE REGIONS</span><h2 id="difficult-title">Difficult cases</h2><p>Open a marked region or manage its note in the Source inspector.</p></div><button id="difficult-close" class="icon-button" aria-label="Close difficult cases"><svg><use href="#i-close"/></svg></button></div>
+    <div class="comparison-filters"><label>Show <select id="difficult-scope"><option value="current">Current document</option><option value="all">All documents</option></select></label><label>Search <input id="difficult-search" type="search" placeholder="Document, page or note"></label></div>
+    <div class="comparison-results" id="difficult-results" tabindex="0" aria-live="polite"></div>
+    <div class="comparison-foot"><span id="difficult-list-status" role="status"></span><div><button id="difficult-list-retry" class="small-button" hidden>Retry</button> <button id="difficult-list-more" class="small-button" hidden>Show more</button></div></div>
+  </dialog>
+  <dialog id="tag-dialog" aria-labelledby="tag-title">
+    <div class="comparison-head"><div><span class="eyebrow">REVIEW TAGS</span><h2 id="tag-title">Tag selection</h2><p>Add or remove labels for this output cell or source area.</p></div><button id="tag-close" class="icon-button" aria-label="Close tag editor"><svg><use href="#i-close"/></svg></button></div>
+    <form id="tag-form" class="tag-form">
+      <label for="tag-target">Target</label><select id="tag-target"></select>
+      <label for="tag-input">Add tags</label><div class="tag-input-row"><input id="tag-input" maxlength="500" list="tag-suggestions" placeholder="e.g. unclear digit, check date"><datalist id="tag-suggestions"></datalist><button id="tag-add" class="small-button" type="button">Add</button></div>
+      <p class="tag-help">Separate tags with commas or press Enter to add each one. Up to 12 tags, 40 characters each.</p>
+      <div id="tag-chips" class="tag-chips" aria-live="polite"></div>
+      <p id="tag-validation" class="tag-validation" role="status" aria-live="polite"></p>
+      <div class="dialog-actions"><button id="tag-cancel" class="button" type="button">Cancel</button><button id="tag-save" class="button dark" type="submit">Save tags</button></div>
+    </form>
+  </dialog>
+  <dialog id="tag-list-dialog" aria-labelledby="tag-list-title">
+    <div class="comparison-head"><div><span class="eyebrow">CURRENT DOCUMENT</span><h2 id="tag-list-title">Tagged items</h2><p>Open a saved selection or edit its tags.</p></div><button id="tag-list-close" class="icon-button" aria-label="Close tagged items"><svg><use href="#i-close"/></svg></button></div>
+    <div class="comparison-filters"><label>Search <input id="tag-search" type="search" placeholder="Tag, value or address"></label></div>
+    <div id="tag-list-results" class="comparison-results" tabindex="0"></div>
+    <div class="comparison-foot"><span id="tag-list-status" role="status"></span></div>
+  </dialog>
+  <dialog id="feedback-dialog" aria-labelledby="feedback-title" aria-describedby="feedback-description">
+    <div class="comparison-head"><div><span class="eyebrow">MANUAL SHARING</span><h2 id="feedback-title">Download feedback ZIP</h2></div><button id="feedback-close" class="icon-button" aria-label="Close feedback download"><svg><use href="#i-close"/></svg></button></div>
+    <div class="feedback-body"><p id="feedback-description">The ZIP contains this document’s edits, excluded rows, tags, difficult-case bookmarks and notes, review progress, and available source crops. Large or unlinked areas may be listed without a crop. Share it manually with the project team if you choose.</p><p class="tag-help">Nothing is sent automatically. Source crops may contain sensitive handwriting. Review the ZIP before sharing.</p><p id="feedback-status" role="status" aria-live="polite"></p><div class="dialog-actions"><button id="feedback-cancel" class="button" type="button">Cancel</button><button id="feedback-download" class="button dark" type="button"><svg><use href="#i-download"/></svg> Save ZIP</button></div></div>
+  </dialog>
+  <script src="/app.js" defer></script>
+</body>
+</html>

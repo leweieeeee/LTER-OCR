@@ -1,0 +1,507 @@
+{
+  "numeric_rules": [
+    {
+      "survey_family": "FROND_DENSITY",
+      "kind": "integer",
+      "character_map": []
+    },
+    {
+      "survey_family": "FROND_DENSITY",
+      "kind": "decimal",
+      "character_map": []
+    },
+    {
+      "survey_family": "FROND_DENSITY",
+      "kind": "decimal",
+      "character_map": []
+    },
+    {
+      "survey_family": "FROND_DENSITY",
+      "kind": "integer",
+      "character_map": []
+    },
+    {
+      "survey_family": "FROND_DENSITY",
+      "kind": "integer",
+      "character_map": []
+    },
+    {
+      "survey_family": "FROND_DENSITY",
+      "kind": "decimal",
+      "character_map": []
+    },
+    {
+      "survey_family": "FROND_DENSITY",
+      "kind": "decimal",
+      "character_map": []
+    },
+    {
+      "survey_family": "FROND_DENSITY",
+      "kind": "integer",
+      "character_map": []
+    },
+    {
+      "survey_family": "FROND_LOSS",
+      "kind": "integer",
+      "character_map": []
+    },
+    {
+      "survey_family": "FROND_LOSS",
+      "kind": "decimal",
+      "character_map": []
+    },
+    {
+      "survey_family": "FROND_LOSS",
+      "kind": "decimal",
+      "character_map": []
+    },
+    {
+      "survey_family": "FROND_LOSS",
+      "kind": "integer",
+      "character_map": []
+    },
+    {
+      "survey_family": "FROND_LOSS",
+      "kind": "integer",
+      "character_map": []
+    },
+    {
+      "survey_family": "DETRITUS",
+      "kind": "integer",
+      "character_map": [
+        {
+          "from": "1",
+          "to": [
+            "1",
+            "1"
+          ]
+        },
+        {
+          "from": "2",
+          "to": [
+            "2",
+            "2"
+          ]
+        },
+        {
+          "from": "3",
+          "to": [
+            "3",
+            "3"
+          ]
+        },
+        {
+          "from": "4",
+          "to": [
+            "4",
+            "4"
+          ]
+        },
+        {
+          "from": "5",
+          "to": [
+            "5",
+            "5"
+          ]
+        },
+        {
+          "from": "6",
+          "to": [
+            "6",
+            "6"
+          ]
+        },
+        {
+          "from": "7",
+          "to": [
+            "7",
+            "7"
+          ]
+        },
+        {
+          "from": "8",
+          "to": [
+            "8",
+            "8"
+          ]
+        },
+        {
+          "from": "9",
+          "to": [
+            "9",
+            "9"
+          ]
+        },
+        {
+          "from": "0",
+          "to": [
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "survey_family": "DETRITUS",
+      "kind": "integer",
+      "character_map": [
+        {
+          "from": "1",
+          "to": [
+            "1",
+            "1"
+          ]
+        },
+        {
+          "from": "2",
+          "to": [
+            "2",
+            "2"
+          ]
+        },
+        {
+          "from": "3",
+          "to": [
+            "3",
+            "3"
+          ]
+        },
+        {
+          "from": "4",
+          "to": [
+            "4",
+            "4"
+          ]
+        },
+        {
+          "from": "5",
+          "to": [
+            "5",
+            "5"
+          ]
+        },
+        {
+          "from": "6",
+          "to": [
+            "6",
+            "6"
+          ]
+        },
+        {
+          "from": "7",
+          "to": [
+            "7",
+            "7"
+          ]
+        },
+        {
+          "from": "8",
+          "to": [
+            "8",
+            "8"
+          ]
+        },
+        {
+          "from": "9",
+          "to": [
+            "9",
+            "9"
+          ]
+        },
+        {
+          "from": "0",
+          "to": [
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "survey_family": "DETRITUS",
+      "kind": "decimal",
+      "character_map": [
+        {
+          "from": "1",
+          "to": [
+            "1",
+            "1"
+          ]
+        },
+        {
+          "from": "2",
+          "to": [
+            "2",
+            "2"
+          ]
+        },
+        {
+          "from": "3",
+          "to": [
+            "3",
+            "3"
+          ]
+        },
+        {
+          "from": "4",
+          "to": [
+            "4",
+            "4"
+          ]
+        },
+        {
+          "from": "5",
+          "to": [
+            "5",
+            "5"
+          ]
+        },
+        {
+          "from": "6",
+          "to": [
+            "6",
+            "6"
+          ]
+        },
+        {
+          "from": "7",
+          "to": [
+            "7",
+            "7"
+          ]
+        },
+        {
+          "from": "8",
+          "to": [
+            "8",
+            "8"
+          ]
+        },
+        {
+          "from": "9",
+          "to": [
+            "9",
+            "9"
+          ]
+        },
+        {
+          "from": "0",
+          "to": [
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "survey_family": "FISH",
+      "kind": "integer",
+      "character_map": []
+    },
+    {
+      "survey_family": "FISH",
+      "kind": "decimal",
+      "character_map": []
+    },
+    {
+      "survey_family": "FISH",
+      "kind": "integer",
+      "character_map": []
+    },
+    {
+      "survey_family": "FISH",
+      "kind": "integer",
+      "character_map": []
+    },
+    {
+      "survey_family": "QUAD",
+      "kind": "integer",
+      "character_map": []
+    },
+    {
+      "survey_family": "QUAD",
+      "kind": "integer",
+      "character_map": []
+    },
+    {
+      "survey_family": "QUAD",
+      "kind": "integer",
+      "character_map": []
+    },
+    {
+      "survey_family": "QUAD",
+      "kind": "decimal",
+      "character_map": [
+        {
+          "from": "S",
+          "to": [
+            "5"
+          ]
+        },
+        {
+          "from": "s",
+          "to": [
+            "5"
+          ]
+        }
+      ]
+    }
+  ],
+  "column_rules": [
+    {
+      "survey_family": "FROND_DENSITY",
+      "field": "SIDE",
+      "valid_values": [
+        "N",
+        "S"
+      ],
+      "character_map": [
+        {
+          "from": "1",
+          "to": [
+            "N",
+            "S"
+          ]
+        },
+        {
+          "from": "2",
+          "to": [
+            "N",
+            "S"
+          ]
+        },
+        {
+          "from": "3",
+          "to": [
+            "N",
+            "S"
+          ]
+        },
+        {
+          "from": "4",
+          "to": [
+            "N",
+            "S"
+          ]
+        },
+        {
+          "from": "5",
+          "to": [
+            "N",
+            "S"
+          ]
+        },
+        {
+          "from": "6",
+          "to": [
+            "N",
+            "S"
+          ]
+        },
+        {
+          "from": "8",
+          "to": [
+            "N",
+            "S"
+          ]
+        },
+        {
+          "from": "9",
+          "to": [
+            "N",
+            "S"
+          ]
+        },
+        {
+          "from": "N",
+          "to": [
+            "N",
+            "S"
+          ]
+        },
+        {
+          "from": "S",
+          "to": [
+            "N",
+            "S"
+          ]
+        }
+      ],
+      "side_context": "transect_structure"
+    },
+    {
+      "survey_family": "FROND_DENSITY",
+      "field": "CODE_COLUMNS",
+      "code_scope": "survey_authority"
+    },
+    {
+      "survey_family": "FROND_DENSITY",
+      "field": "DASH_COLUMNS",
+      "dash_policy": "horizontal_stroke"
+    },
+    {
+      "survey_family": "FROND_LOSS",
+      "field": "DASH_COLUMNS",
+      "dash_policy": "horizontal_stroke"
+    },
+    {
+      "survey_family": "DETRITUS",
+      "field": "CODE_COLUMNS",
+      "code_scope": "survey_authority"
+    },
+    {
+      "survey_family": "DETRITUS",
+      "field": "DASH_COLUMNS",
+      "dash_policy": "preserve"
+    },
+    {
+      "survey_family": "FISH",
+      "field": "CODE_COLUMNS",
+      "code_scope": "survey_authority"
+    },
+    {
+      "survey_family": "FISH",
+      "field": "DASH_COLUMNS",
+      "dash_policy": "horizontal_stroke"
+    },
+    {
+      "survey_family": "QUAD",
+      "field": "CODE_COLUMNS",
+      "code_scope": "survey_authority"
+    },
+    {
+      "survey_family": "QUAD",
+      "field": "DASH_COLUMNS",
+      "dash_policy": "horizontal_stroke"
+    },
+    {
+      "survey_family": "FROND_LOSS",
+      "field": "PLANT",
+      "identifier_prefixes": [
+        "AB",
+        "AQ",
+        "MK"
+      ],
+      "identifier_digits": [
+        3
+      ],
+      "character_map": [
+        {
+          "from": "A",
+          "to": [
+            "A",
+            "A"
+          ]
+        },
+        {
+          "from": "M",
+          "to": [
+            "M",
+            "M"
+          ]
+        }
+      ],
+      "prefix_resolution": "consistent_page_prefix"
+    }
+  ]
+}
