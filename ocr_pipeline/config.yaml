@@ -1,0 +1,90 @@
+render:
+  dpi: 200
+orientation:
+  use_doc_orientation_model: true
+  model_name: PP-LCNet_x1_0_doc_ori
+  deskew: true
+  max_skew_deg: 5.0
+  min_skew_deg: 0.15
+layout:
+  model_name: PP-DocLayout_plus-L
+  threshold: 0.5
+  table_labels:
+  - table
+  table_padding_px: 10
+cells:
+  model_name: RT-DETR-L_wired_table_cell_det
+  threshold: 0.3
+ocr:
+  lang: en
+  text_det_limit_side_len: 1600
+  text_det_limit_type: max
+  rec_model_name: PP-OCRv6_medium_rec
+grid:
+  row_tolerance: 0.5
+  col_tolerance: 0.5
+  min_overlap: 0.3
+export:
+  blank_equivalent_marks: true
+  conf_pass_rate: 0.5
+  conf_review: 0.85
+arrows:
+  enabled: true
+  require_visual_arrowhead_for_surveys:
+  - QUAD
+  - FISH
+  - FROND_LOSS
+  - KELP
+  - CRYPTIC_FISH
+  col_margin: 0.12
+  min_coverage: 0.55
+  min_tail_coverage: 0.25
+  pass_through_coverage: 0.85
+  stray_max_conf: 0.95
+  tail_max_conf: 0.9
+  tail_min_ink: 0.004
+  max_stroke_px: 14
+  max_drift_px: 3
+  min_run_rows: 1.0
+  arrow_glyphs:
+  - ↓
+  - ↑
+  - '|'
+  - '||'
+  - √
+  - V
+  - v
+  arrow_like_text:
+  - '|'
+  - '||'
+  - l
+  - I
+  - i
+  - '!'
+  - V
+  - v
+  - J
+  - j
+  - ↓
+  - Y
+  - y
+  - \
+  - /
+  - U
+  - W
+  - ¥
+  - ↑
+  - √
+  - L
+llm:
+  enabled: true
+  host: http://localhost:11434
+  model: qwen2.5:7b
+  temperature: 0
+  seed: 42
+  timeout_s: 900
+  keep_alive: 30m
+postprocess:
+  defaults:
+    ENTERED_BY: genAI
+    CHECKED_BY: ""

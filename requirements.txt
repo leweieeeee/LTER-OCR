@@ -1,0 +1,8 @@
+-r requirements-demo.txt
+pandas>=2.2,<4
+opencv-python>=4.9,<6
+PyYAML>=6,<7
+requests>=2.31,<3
+paddleocr==3.7.0
+paddlex==3.7.2
+paddlepaddle==3.3.1
