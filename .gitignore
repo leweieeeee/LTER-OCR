@@ -1,8 +1,0 @@
-.venv/
-__pycache__/
-*.py[cod]
-.pytest_cache/
-local_review/studio/data/
-*.log
-*.tmp
-.env
